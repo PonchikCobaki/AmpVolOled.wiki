@@ -1,3 +1,6 @@
+![Logo](https://drive.google.com/open?id=1Mvh2EG9yQgVxPxwAhIFCJs8wOhw6OZ3l)
+![first](https://drive.google.com/open?id=1Mt90hgIkH8zr39Cf0EOlKhzyQfQqukEO)
+![second](https://drive.google.com/open?id=1MrmfoKuYmDBjcoZbCr6NtwbUNGkJ8C-b)
 # **Установка** 
 установить сначала ядро, затем библиотеки , после залить в ардуино.
 
