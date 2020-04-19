@@ -1,4 +1,5 @@
-[photo](https://drive.google.com/drive/folders/1MrFSBvYp3VErgE37XpHSfU0Kp-Pmwjhl?usp=sharing)# **Установка** 
+[photo](https://drive.google.com/drive/folders/1MrFSBvYp3VErgE37XpHSfU0Kp-Pmwjhl?usp=sharing)
+# **Установка** 
 установить сначала ядро, затем библиотеки , после залить в ардуино.
 
 # Распиновка:
